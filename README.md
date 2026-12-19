@@ -75,11 +75,3 @@ http:
         servers:
           - url: http://127.0.0.1:5000
 ```
-
-# Testing
-
-```sh
-go test -race ./...
-```
-
-CI also runs `golangci-lint` and the tests under [yaegi](https://github.com/traefik/yaegi), the interpreter Traefik uses to run plugins.
